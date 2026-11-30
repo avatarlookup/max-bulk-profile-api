@@ -1,5 +1,9 @@
 # MAX bulk number profile — official API examples | AvatarLookup
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** The product it documents is no longer offered by AvatarLookup.
+> See the current official examples at **https://github.com/avatarlookup** and the API documentation at **https://avatarlookup.com/api-docs**.
+
 Upload numbers and download the MAX profile data, avatar included.
 
 This repository covers the **asynchronous, file-based** product `max_profile_batch`. Submit a file, keep the returned task ID, poll it, then use the result URL after success. It is separate from synchronous `/api/v1/check` and `/api/v1/batch-check` integrations.
